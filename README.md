@@ -29,3 +29,13 @@ Kill points, for each of charge, issue and mail: after the call but before the r
 - It is a small model written for this test, not any product's engine
 - One kill and one restart per trial; no concurrent attempts and no lost disk
 - The step result and the service's table share one SQLite file for convenience. The model never writes both in one transaction
+
+## Results
+
+[`results/53090485828/SUMMARY.md`](results/53090485828/SUMMARY.md), from [this run](https://github.com/linto-dev-lab/durable-steps-crash-test/actions/runs/53090485828):
+6 machines (x64 and arm64), 120 kills per condition, and the counts were the same on every machine.
+
+- `restart` repeated finished work at all 6 kill points
+- `save` repeated work only when the process died after the call and before the result was saved
+- `save+key` repeated nothing, because the service turned the second call away
+- A number made outside a step changed after the restart in every mode. A saved number did not

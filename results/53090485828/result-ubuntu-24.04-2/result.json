@@ -1,0 +1,186 @@
+{
+ "node": "v24.22.3",
+ "arch": "x64",
+ "rows": [
+  {
+   "mode": "restart",
+   "point": "charge:done-not-saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 20,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  },
+  {
+   "mode": "restart",
+   "point": "charge:saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 20,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  },
+  {
+   "mode": "restart",
+   "point": "issue:done-not-saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 20,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 20
+  },
+  {
+   "mode": "restart",
+   "point": "issue:saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 20,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 20
+  },
+  {
+   "mode": "restart",
+   "point": "mail:done-not-saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 20,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 20
+  },
+  {
+   "mode": "restart",
+   "point": "mail:saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 20,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 20
+  },
+  {
+   "mode": "save",
+   "point": "charge:done-not-saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 20,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  },
+  {
+   "mode": "save",
+   "point": "charge:saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 0,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  },
+  {
+   "mode": "save",
+   "point": "issue:done-not-saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 20,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  },
+  {
+   "mode": "save",
+   "point": "issue:saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 0,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  },
+  {
+   "mode": "save",
+   "point": "mail:done-not-saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 20,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  },
+  {
+   "mode": "save",
+   "point": "mail:saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 0,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  },
+  {
+   "mode": "save+key",
+   "point": "charge:done-not-saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 0,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  },
+  {
+   "mode": "save+key",
+   "point": "charge:saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 0,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  },
+  {
+   "mode": "save+key",
+   "point": "issue:done-not-saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 0,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  },
+  {
+   "mode": "save+key",
+   "point": "issue:saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 0,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  },
+  {
+   "mode": "save+key",
+   "point": "mail:done-not-saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 0,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  },
+  {
+   "mode": "save+key",
+   "point": "mail:saved",
+   "trials": 20,
+   "killed": 20,
+   "duplicated": 0,
+   "missing": 0,
+   "changedOutside": 20,
+   "changedInside": 0
+  }
+ ]
+}
